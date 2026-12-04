@@ -47,6 +47,8 @@ jobs:
         with:
           distribution: "temurin"
           java-version: 17
+          # Always resolve the newest Temurin 17 instead of the runner's preinstalled JDK
+          check-latest: true
           cache: 'maven'
 
       - name: Maven package without tests
